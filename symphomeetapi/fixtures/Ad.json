@@ -1,0 +1,22 @@
+[
+    {
+        "model": "symphomeetapi.ad",
+        "pk": 1,
+        "fields": {
+            "name": "Evan's Quintet Jam",
+            "chamber": "Quintet",
+            "description": "I would love to gather some local players to site-read some quintets!",
+            "public": true
+        }
+    },
+    {
+        "model": "symphomeetapi.ad",
+        "pk": 2,
+        "fields": {
+            "name": "Quartet tryouts",
+            "chamber": "Quartet",
+            "description": "Looking to create a enw quartet for contracted gigs and arrangement fun!",
+            "public": true
+        }
+    }
+]

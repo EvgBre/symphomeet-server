@@ -1,0 +1,22 @@
+[
+    {
+        "model": "symphomeetapi.musician",
+        "pk": 1,
+        "fields": {
+            "name": "Evan Breland",
+            "instrument": "Cello",
+            "image": "N/A",
+            "bio": "I started playing the celoo whenI was 10."
+        }
+    },
+    {
+        "model": "symphomeetapi.musician",
+        "pk": 2,
+        "fields": {
+            "name": "Pytr Tchaik",
+            "instrument": "Piano",
+            "image": "N/A",
+            "bio": "I'm a composer but not like the famous one who made the Nutcracker."
+        }
+    }
+]
