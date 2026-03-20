@@ -1,0 +1,21 @@
+[
+    {
+        "model": "symphomeetapi.admusician",
+        "pk": 1,
+        "fields": {
+            "ad_id": 1,
+            "date": "4/1/2026",
+            "musician_id": 1
+
+        }
+    },
+    {
+        "model": "symphomeetapi.admusician",
+        "pk": 2,
+        "fields": {
+            "ad_id": 2,
+            "date": "4/17/2026",
+            "musician_id": 2
+        }
+    }
+]

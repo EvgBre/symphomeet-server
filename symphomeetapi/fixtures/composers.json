@@ -1,0 +1,21 @@
+[
+    {
+        "model": "symphomeetapi.composer",
+        "pk": 1,
+        "fields": {
+            "name": "Pyotr Tchaikovsky",
+            "dates": "May 7, 1840 - November 6, 1893",
+            "image": "Broken url"
+        }
+        
+    },
+    {
+        "model": "symphomeetapi.composer",
+        "pk": 2,
+        "fields": {
+            "name": "Johannes Brahms",
+            "dates": "May 7, 1833 - NApril 3, 1897",
+            "image": "Broken url"
+        }
+    }
+]
